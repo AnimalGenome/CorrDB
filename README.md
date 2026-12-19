@@ -1,4 +1,4 @@
-README
+# README
 
 This is a temporary location for Animal QTLdb data downloads. Check Animal QTLdb site for up to date information.
 
